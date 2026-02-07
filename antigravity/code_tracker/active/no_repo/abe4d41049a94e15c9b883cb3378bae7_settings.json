@@ -1,0 +1,8 @@
+x{
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  },
+  "hasSeenIdeIntegrationNudge": true
+}x2,file:///c:/Users/choij/.gemini/settings.json

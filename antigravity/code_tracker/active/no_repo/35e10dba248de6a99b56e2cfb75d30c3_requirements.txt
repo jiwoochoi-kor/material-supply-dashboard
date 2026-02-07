@@ -1,0 +1,5 @@
+%streamlit
+pandas
+plotly
+openpyxl
+%*cascade082/file:///C:/Users/choij/.gemini/requirements.txt

@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "Rebuild dashboard using Product Group from master.xlsx as the primary organizational unit. Updates data loader to correct column indices.",
+  "updatedAt": "2026-02-07T03:14:17.249669600Z"
+}

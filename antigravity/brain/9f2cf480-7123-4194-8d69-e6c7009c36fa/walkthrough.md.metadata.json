@@ -1,0 +1,6 @@
+{
+  "artifactType": "ARTIFACT_TYPE_WALKTHROUGH",
+  "summary": "Updated walkthrough with robust dataframe serialization fix",
+  "updatedAt": "2026-02-07T05:15:01.852819300Z",
+  "version": "2"
+}

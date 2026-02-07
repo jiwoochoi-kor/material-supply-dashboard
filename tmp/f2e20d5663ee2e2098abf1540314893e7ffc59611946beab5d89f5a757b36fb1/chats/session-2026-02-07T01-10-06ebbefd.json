@@ -1,0 +1,26 @@
+{
+  "sessionId": "06ebbefd-2064-414c-9460-54d5aea54d86",
+  "projectHash": "f2e20d5663ee2e2098abf1540314893e7ffc59611946beab5d89f5a757b36fb1",
+  "startTime": "2026-02-07T01:11:24.698Z",
+  "lastUpdated": "2026-02-07T01:11:33.938Z",
+  "messages": [
+    {
+      "id": "f8dca151-b4db-4e08-be22-427f903f9a22",
+      "timestamp": "2026-02-07T01:11:24.699Z",
+      "type": "info",
+      "content": "\n\nCode Assist login required.\nAttempting to open authentication page in your browser.\nOtherwise navigate to:\n\nhttps://accounts.google.com/o/oauth2/v2/auth?redirect_uri=http%3A%2F%2F127.0.0.1%3A55449%2Foauth2callback&access_type=offline&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&state=e5c74b122cba049a08693958982303bf9ce8bc6f08d384fc9d2ec7ea4f6886b7&response_type=code&client_id=681255809395-oo8ft2oprdrnp9e3aqf6av3hmdib135j.apps.googleusercontent.com\n\n\n"
+    },
+    {
+      "id": "31a73b5b-f93e-4de5-a63e-abb6b86f4746",
+      "timestamp": "2026-02-07T01:11:24.915Z",
+      "type": "info",
+      "content": "Waiting for authentication...\n"
+    },
+    {
+      "id": "75b40a5a-2170-4325-8b7f-d779bff3de58",
+      "timestamp": "2026-02-07T01:11:33.938Z",
+      "type": "info",
+      "content": "Authentication succeeded\n"
+    }
+  ]
+}

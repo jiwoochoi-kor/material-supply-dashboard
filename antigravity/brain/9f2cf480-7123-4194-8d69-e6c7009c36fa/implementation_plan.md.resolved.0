@@ -1,0 +1,43 @@
+# Firebase Deployment Plan - Streamlit App
+
+The goal is to deploy the current Streamlit application using the Firebase CLI. Since `gcloud` and `docker` are not available, we will rely on Firebase Cloud Functions (Gen 2) which supports Python and runs on Cloud Run, allowing us to serve dynamic content.
+
+## User Review Required
+
+> [!IMPORTANT]
+> **Firebase Login Required**: I detected that `firebase projects:list` failed. You must run `firebase login` in your terminal to authenticate.
+> **Project Creation**: Do you have an existing Firebase Project ID to use? If not, I can try to create one (requires unique ID).
+
+> [!WARNING]
+> **Streamlit on Firebase**: Firebase Hosting is primarily for static sites. Deploying Streamlit requires a runtime. We will use **Cloud Functions 2nd Gen** (Python) to serve the app. This is a workaround since direct Cloud Run deployment usually requires `gcloud`. 
+> *Constraint*: WebSockets (used by Streamlit) are supported on Cloud Run (Gen 2 Functions), but we must ensure the configuration is correct.
+
+## Proposed Changes
+
+We will configure the current directory to be a Firebase project.
+
+### Configuration Files
+
+#### [NEW] `firebase.json`
+- Configure `hosting` with a rewrite to the Cloud Function.
+- Configure `functions` to point to the source code.
+
+#### [NEW] `.firebaserc`
+- Store the project alias (default).
+
+#### [NEW] `main.py` (if needed)
+- If we cannot run [app.py](file:///c:/Users/choij/.gemini/app.py) directly as a function, we may need a wrapper using `functions-framework`. 
+- *Strategy*: We will try to map the root to the `app` function.
+
+### Code Adjustments
+- We might need to adjust [requirements.txt](file:///c:/Users/choij/.gemini/requirements.txt) to include `functions-framework`.
+
+## Verification Plan
+
+### Automated Tests
+- None (Deployment task).
+
+### Manual Verification
+1.  Run `firebase deploy`.
+2.  Visit the Hosting URL.
+3.  Verify the Streamlit app loads and functions (interacts with data).

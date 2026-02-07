@@ -1,0 +1,30 @@
+[
+  {
+    "sessionId": "f5b5e10b-3a32-48c9-9a54-14e4c02dd240",
+    "messageId": 0,
+    "type": "user",
+    "message": "hi",
+    "timestamp": "2026-02-07T01:14:29.328Z"
+  },
+  {
+    "sessionId": "f5b5e10b-3a32-48c9-9a54-14e4c02dd240",
+    "messageId": 1,
+    "type": "user",
+    "message": "npx skills add https://github.com/streamlit/agent-skills --skill developing-with-streamlit",
+    "timestamp": "2026-02-07T04:32:36.679Z"
+  },
+  {
+    "sessionId": "f5b5e10b-3a32-48c9-9a54-14e4c02dd240",
+    "messageId": 2,
+    "type": "user",
+    "message": "git --version",
+    "timestamp": "2026-02-07T04:35:12.230Z"
+  },
+  {
+    "sessionId": "f5b5e10b-3a32-48c9-9a54-14e4c02dd240",
+    "messageId": 3,
+    "type": "user",
+    "message": "git --version",
+    "timestamp": "2026-02-07T04:35:50.558Z"
+  }
+]
